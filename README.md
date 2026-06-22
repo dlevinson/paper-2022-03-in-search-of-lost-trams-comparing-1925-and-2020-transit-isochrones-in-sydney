@@ -1,5 +1,9 @@
 # In Search Of Lost Trams: Comparing 1925 And 2020 Transit Isochrones In Sydney
 
+## Contribution
+
+This paper reconstructs Sydney's 1925 tram network in modern routing tools to compare historical and contemporary public-transport accessibility. It finds that today's bus-based system provides greater overall access than the former tram network alone, while the central city would have benefited from retaining key historical tram lines.
+
 Paper ID: `paper-2022-03`
 
 ## Bibliographic Information
